@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1B5E20"/>
+  <circle cx="180" cy="220" r="82" fill="#43A047"/>
+  <circle cx="312" cy="220" r="82" fill="#F4511E"/>
+  <path d="M154 139c44-61 115-54 158-8-72-4-122 22-158 8z" fill="#8BC34A"/>
+  <text x="256" y="380" text-anchor="middle" font-family="Arial" font-size="62" font-weight="700" fill="#FFFFFF">SVB</text>
+</svg>
